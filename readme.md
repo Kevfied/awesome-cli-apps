@@ -188,6 +188,7 @@ Inspired by the [awesome](https://github.com/sindresorhus/awesome) list thing.
 - [dotenv-diff](https://github.com/Chrilleweb/dotenv-diff) - Validate environment variable usage in a codebase.
 - [ota](https://github.com/ota-run/ota) - Unified diagnosable repo setup across stacks (local, deploy, CI, agents).
 - [herdr-reviewr](https://github.com/persiyanov/herdr-reviewr) - Review a coding agent's diff and send line comments back to it.
+- [repomap](https://github.com/Kevfied/repomap) - Map any codebase into an interactive dependency atlas: dead files, import cycles, churn hotspots.
 
 ### Text Editors
 
